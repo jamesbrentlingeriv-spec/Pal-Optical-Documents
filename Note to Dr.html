@@ -90,7 +90,17 @@
         <header class="bg-slate-800 text-white p-6 md:p-8 flex flex-col sm:flex-row justify-between items-start sm:items-end border-b-4 border-blue-500 print-clean print:p-4 print:pb-2">
             <div class="mb-4 sm:mb-0">
                 <h1 class="text-3xl font-bold tracking-tight text-white print:text-black print:text-2xl">IMPORTANT NOTES</h1>
-                <p class="text-slate-300 print:text-slate-700 mt-1 font-medium print:text-sm">To: Dr. Robbins</p>
+                <div class="flex items-center gap-2 print:flex items-center print:gap-2">
+                    <span class="text-slate-300 print:text-slate-700 font-medium print:text-sm">To:</span>
+                    <select id="doctorName" name="doctorName" class="no-print bg-transparent text-white text-sm font-medium border-none focus:ring-0 outline-none appearance-none cursor-pointer">
+                        <option value="Dr. Robbins">Dr. Robbins</option>
+                        <option value="April">April</option>
+                        <option value="Linda">Linda</option>
+                        <option value="Sabrina">Sabrina</option>
+                        <option value="Tracy">Tracy</option>
+                    </select>
+                    <span id="doctorNamePrint" class="hidden print:inline-block text-slate-700 font-medium print:text-sm">Dr. Robbins</span>
+                </div>
             </div>
             <div class="text-left sm:text-right">
                 <p class="text-sm text-slate-300 print:text-slate-600 uppercase tracking-wider font-semibold print:text-xs">Prepared By</p>
@@ -222,10 +232,14 @@
             form.reset();
             setCurrentDate(); // Re-apply today's date after resetting
             closeMessageBox();
-            
+
             // Reset textarea height
             const textarea = document.getElementById('explanation');
-            textarea.style.height = '500px'; 
+            textarea.style.height = '500px';
+
+            // Reset doctor dropdown to default
+            const doctorSelect = document.getElementById('doctorName');
+            if (doctorSelect) doctorSelect.value = 'Dr. Robbins';
         }
 
         // Auto-expand textarea as the user types
@@ -252,7 +266,14 @@
             patientInput.addEventListener('input', updateDocTitle);
             patientInput.addEventListener('change', updateDocTitle);
         }
-        window.addEventListener('beforeprint', updateDocTitle);
+        window.addEventListener('beforeprint', () => {
+            updateDocTitle();
+            const doctorSelect = document.getElementById('doctorName');
+            const doctorPrint = document.getElementById('doctorNamePrint');
+            if (doctorSelect && doctorPrint) {
+                doctorPrint.textContent = doctorSelect.value;
+            }
+        });
     </script>
 </body>
 </html>
