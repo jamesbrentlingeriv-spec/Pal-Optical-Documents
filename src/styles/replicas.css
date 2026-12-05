@@ -450,7 +450,7 @@
   border-bottom: 2px solid #000;
   font-size: 0.75rem;
   line-height: 1;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: -0.025em;
   text-transform: uppercase;
   text-align: center;
@@ -462,7 +462,7 @@
 
 .fee-slip-container .sub-section-title {
   margin-bottom: 0;
-  font-weight: 400;
+  font-weight: 700;
   font-size: 8px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -471,7 +471,7 @@
 .fee-slip-container .label-text {
   line-height: 1.25;
   font-size: 8px;
-  font-weight: 400;
+  font-weight: 700;
   text-transform: uppercase;
 }
 
@@ -481,9 +481,9 @@
   font-size: 7px;
 }
 
-/* Keep the doctor's fee slip consistently regular-weight on screen and in print. */
-.fee-slip-container,
-.fee-slip-container * {
+/* Inputted text stays regular weight; static form text (labels/titles) is bold. */
+.fee-slip-container input:not([type=checkbox]):not([type=radio]),
+.fee-slip-container input[type=number] {
   font-weight: 400 !important;
 }
 
