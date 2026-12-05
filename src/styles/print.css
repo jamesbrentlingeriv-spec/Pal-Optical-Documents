@@ -903,7 +903,7 @@
   /* Header in print */
   body.active-form-fee-slip .fee-slip-container .header-input input {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 26px !important;
     min-height: 26px !important;
     line-height: 1.0 !important;
@@ -913,7 +913,7 @@
 
   body.active-form-fee-slip .fee-slip-container .header-input span {
     font-size: 9.5pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
   }
 
   body.active-form-fee-slip .fee-slip-container .mb-4 {
@@ -978,7 +978,7 @@
   /* General input overrides */
   body.active-form-fee-slip .fee-slip-container input:not([type=checkbox]):not([type=radio]) {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 22px !important;
     min-height: 22px !important;
     line-height: 1.0 !important;
@@ -989,7 +989,7 @@
   /* Procedure value input in columns */
   body.active-form-fee-slip .fee-slip-container .proc-val {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 18px !important;
     min-height: 18px !important;
     width: 55px !important;
@@ -1006,7 +1006,7 @@
   body.active-form-fee-slip .fee-slip-container #fs-cl-s1,
   body.active-form-fee-slip .fee-slip-container #fs-cl-s2 {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 20px !important;
     min-height: 20px !important;
     line-height: 1.0 !important;
@@ -1038,7 +1038,7 @@
 
   body.active-form-fee-slip .fee-slip-container .summary-input span {
     font-size: 8pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     line-height: 1.0 !important;
     color: #000000 !important;
     text-transform: uppercase !important;
@@ -1048,7 +1048,7 @@
 
   body.active-form-fee-slip .fee-slip-container .summary-input input {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     color: #000000 !important;
     -webkit-text-fill-color: #000000 !important;
     text-align: left !important;
@@ -1073,7 +1073,7 @@
 
   body.active-form-fee-slip .fee-slip-container .summary-input span.text-sm {
     font-size: 12pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     line-height: 1.0 !important;
     color: #000000 !important;
     visibility: visible !important;

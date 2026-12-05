@@ -372,6 +372,7 @@
 .fee-slip-container {
   position: relative;
   font-family: "Inter", sans-serif;
+  font-weight: 400;
   margin-inline: auto;
   margin-block: 0;
   border: 1px solid #d4d4d4;
@@ -400,7 +401,7 @@
 
 .fee-slip-container input:not([type=checkbox]):not([type=radio]){
   font-size: 20pt !important;
-  font-weight: 900 !important;
+  font-weight: 400 !important;
   text-transform: uppercase;
   font-family: "Inter", sans-serif;
   height: auto !important;
@@ -418,7 +419,7 @@
 
 .fee-slip-container .header-input input {
   font-size: 20pt !important;
-  font-weight: 900 !important;
+  font-weight: 400 !important;
   text-transform: uppercase;
   height: auto !important;
   min-height: 36px !important;
@@ -426,7 +427,7 @@
 
 .fee-slip-container .summary-input input {
   font-size: 20pt !important;
-  font-weight: 900 !important;
+  font-weight: 400 !important;
   text-transform: uppercase;
   height: auto !important;
   min-height: 34px !important;
@@ -434,7 +435,7 @@
 
 .fee-slip-container .proc-val {
   font-size: 20pt !important;
-  font-weight: 900 !important;
+  font-weight: 400 !important;
   width: 5rem !important;
   height: auto !important;
   min-height: 30px !important;
@@ -449,7 +450,7 @@
   border-bottom: 2px solid #000;
   font-size: 0.75rem;
   line-height: 1;
-  font-weight: 800;
+  font-weight: 400;
   letter-spacing: -0.025em;
   text-transform: uppercase;
   text-align: center;
@@ -461,7 +462,7 @@
 
 .fee-slip-container .sub-section-title {
   margin-bottom: 0;
-  font-weight: 700;
+  font-weight: 400;
   font-size: 8px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -470,14 +471,20 @@
 .fee-slip-container .label-text {
   line-height: 1.25;
   font-size: 8px;
-  font-weight: 700;
+  font-weight: 400;
   text-transform: uppercase;
 }
 
 .fee-slip-container .code-text {
   font-family: "JetBrains Mono", monospace;
-  font-weight: 500;
+  font-weight: 400;
   font-size: 7px;
+}
+
+/* Keep the doctor's fee slip consistently regular-weight on screen and in print. */
+.fee-slip-container,
+.fee-slip-container * {
+  font-weight: 400 !important;
 }
 
 .fee-slip-container .form-input-line {
@@ -793,11 +800,11 @@
 }
 
 .fee-slip-container .font-black {
-  font-weight: 900 !important;
+  font-weight: 400 !important;
 }
 
 .fee-slip-container .font-bold {
-  font-weight: 700 !important;
+  font-weight: 400 !important;
 }
 
 .fee-slip-container .tracking-tighter {
@@ -1005,7 +1012,7 @@
   }
   .fee-slip-container .summary-input input {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     color: #000000 !important;
     -webkit-text-fill-color: #000000 !important;
     height: 21px !important;
@@ -1018,14 +1025,14 @@
   }
   .fee-slip-container .summary-input span {
     font-size: 8pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     line-height: 1.0 !important;
     color: #000000 !important;
     visibility: visible !important;
   }
   .fee-slip-container input:not([type=checkbox]):not([type=radio]) {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 21px !important;
     min-height: 21px !important;
     color: #000000 !important;
@@ -1033,7 +1040,7 @@
   }
   .fee-slip-container .header-input input {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 26px !important;
     min-height: 26px !important;
     color: #000000 !important;
@@ -1041,7 +1048,7 @@
   }
   .fee-slip-container .proc-val {
     font-size: 20pt !important;
-    font-weight: 900 !important;
+    font-weight: 400 !important;
     height: 18px !important;
     min-height: 18px !important;
     width: 55px !important;
